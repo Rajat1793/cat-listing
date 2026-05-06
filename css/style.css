@@ -1,0 +1,45 @@
+body {
+  background-color: #fff6f0;
+}
+
+.cat-image {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.cat-image.loading {
+  opacity: 0;
+  transform: scale(0.97);
+}
+
+.trait-bar {
+  transition: width 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-shine {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.6) 0%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+}
+
+@keyframes pulse-ring {
+  0%   { transform: scale(0.95); box-shadow: 0 0 0 0  rgba(255, 111, 32, 0.4); }
+  70%  { transform: scale(1);    box-shadow: 0 0 0 12px rgba(255, 111, 32, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0  rgba(255, 111, 32, 0); }
+}
+
+.pulse-btn {
+  animation: pulse-ring 2s infinite;
+}
+
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position:  400px 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #ffe8d6 25%, #ffc9a0 50%, #ffe8d6 75%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite;
+}
